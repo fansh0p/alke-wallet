@@ -1,0 +1,27 @@
+:root{
+  --brand:#0d6efd;
+  --bg:#f5f7fb;
+  --card-radius: 14px;
+}
+
+body{ background: var(--bg); }
+
+.card{
+  border: 0;
+  border-radius: var(--card-radius);
+}
+
+.btn{ border-radius: 10px; }
+
+.small-muted{
+  font-size: .9rem;
+  color: #6c757d;
+}
+
+.app-container{
+  max-width: 980px;
+}
+
+.fade-in{
+  display:none;
+}
